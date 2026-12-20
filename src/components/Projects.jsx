@@ -25,6 +25,18 @@ import {
 
 const projectData = [
   {
+    id: 'malex-automation-studio',
+    title: 'Malex Automation Studio',
+    category: 'Industrial Automation',
+    description:
+      'Windows software I created for offline PLC programming and simulation: ladder logic, DC and AC panel wiring, a 3D sorting cell, 120 field device profiles and automated logic tests.',
+    tags: ['PLC programming', 'Panel wiring', 'Virtual commissioning'],
+    accent: '#38bdf8',
+    icon: Sparkles,
+    type: 'software',
+    link: 'https://malex.maleesha.site/',
+  },
+  {
     id: 'power-distribution',
     title: 'Industrial Power Distribution System',
     category: 'Electrical Power',
@@ -345,6 +357,7 @@ function ProjectArtwork({ project, index, reducedMotion }) {
 // ============================================================
 
 function ProjectCard({ project, index }) {
+  const ArrowLink = project.link ? motion.a : motion.div;
   const reducedMotion = useReducedMotion();
 
   // Mouse-responsive 3D rotation
@@ -528,19 +541,38 @@ function ProjectCard({ project, index }) {
               style={{ backgroundColor: project.accent }}
             />
 
-            <span className="font-mono text-[9px] uppercase tracking-[0.2em] text-slate-500">
-              Engineering project
-            </span>
+            {project.link ? (
+              <a
+                href={project.link}
+                target="_blank"
+                rel="noreferrer"
+                className="font-mono text-[9px] uppercase tracking-[0.2em] text-cyan-300 hover:text-cyan-100"
+              >
+                Live software · Download
+              </a>
+            ) : (
+              <span className="font-mono text-[9px] uppercase tracking-[0.2em] text-slate-500">
+                Engineering project
+              </span>
+            )}
           </div>
 
-          <motion.div
+          <ArrowLink
+            {...(project.link
+              ? {
+                  href: project.link,
+                  target: '_blank',
+                  rel: 'noreferrer',
+                  'aria-label': `Open ${project.title}`,
+                }
+              : {})}
             whileHover={
               reducedMotion ? {} : { x: 4, y: -4, scale: 1.15 }
             }
             className="flex h-9 w-9 items-center justify-center rounded-full border border-white/10 bg-slate-950/70 text-slate-300 transition-colors duration-300 group-hover:border-cyan-300/40 group-hover:text-cyan-300"
           >
             <ArrowUpRight className="h-4 w-4" />
-          </motion.div>
+          </ArrowLink>
         </div>
       </div>
     </motion.article>
