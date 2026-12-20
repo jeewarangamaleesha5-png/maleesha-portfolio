@@ -44,10 +44,10 @@ export default function Footer() {
               </p>
               <div className="flex flex-col gap-3 text-sm sm:text-base">
                 <a
-                  href="mailto:maleesha@example.com"
+                  href="mailto:jeewarangamaleesha5@gmail.com"
                   className="text-slate-300 break-all transition hover:text-cyan-300"
                 >
-                  maleesha@example.com
+                  jeewarangamaleesha5@gmail.com
                 </a>
                 <a
                   href="https://github.com"

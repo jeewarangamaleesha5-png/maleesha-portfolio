@@ -48,7 +48,7 @@ export default function ContactMe() {
     setIsSubmitting(true);
     setStatus({ type: '', message: '' });
 
-    const mailtoLink = `mailto:maleesha@example.com?subject=${encodeURIComponent(form.subject.trim())}&body=${encodeURIComponent(
+    const mailtoLink = `mailto:jeewarangamaleesha5@gmail.com?subject=${encodeURIComponent(form.subject.trim())}&body=${encodeURIComponent(
       `Name: ${form.name.trim()}\nEmail: ${form.email.trim()}\n\n${form.message.trim()}`,
     )}`;
 
@@ -94,13 +94,13 @@ export default function ContactMe() {
             </p>
 
             <div className="mt-8 space-y-4">
-              <a href="mailto:maleesha@example.com" className="flex items-center gap-4 rounded-2xl border border-cyan-400/15 bg-slate-950/30 p-4 transition hover:border-cyan-400/40">
+              <a href="mailto:jeewarangamaleesha5@gmail.com" className="flex items-center gap-4 rounded-2xl border border-cyan-400/15 bg-slate-950/30 p-4 transition hover:border-cyan-400/40">
                 <div className="rounded-xl border border-cyan-400/20 bg-cyan-400/10 px-3 py-2 text-cyan-300">
                   <Mail className="h-4 w-4" />
                 </div>
                 <div>
                   <p className="text-xs font-mono uppercase tracking-[0.22em] text-slate-400 mb-1">Email</p>
-                  <p className="text-sm sm:text-base text-white font-medium break-all">maleesha@example.com</p>
+                  <p className="text-sm sm:text-base text-white font-medium break-all">jeewarangamaleesha5@gmail.com</p>
                 </div>
               </a>
 

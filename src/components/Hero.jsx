@@ -75,7 +75,7 @@ export default function Hero() {
             </div>
 
             <div className="mt-10 flex items-center gap-4">
-              <a href="mailto:maleesha@example.com" aria-label="Email" className="rounded-full border border-cyan-400/20 bg-slate-900/40 p-3 text-cyan-200 transition hover:border-cyan-300/40 hover:text-white">
+              <a href="mailto:jeewarangamaleesha5@gmail.com" aria-label="Email" className="rounded-full border border-cyan-400/20 bg-slate-900/40 p-3 text-cyan-200 transition hover:border-cyan-300/40 hover:text-white">
                 <Mail className="h-4 w-4" />
               </a>
               <a href="https://github.com" aria-label="GitHub" target="_blank" rel="noreferrer" className="rounded-full border border-cyan-400/20 bg-slate-900/40 p-3 text-cyan-200 transition hover:border-cyan-300/40 hover:text-white">
