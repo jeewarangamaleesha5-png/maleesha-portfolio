@@ -50,7 +50,7 @@ export default function Footer() {
                   jeewarangamaleesha5@gmail.com
                 </a>
                 <a
-                  href="https://github.com"
+                  href="https://github.com/jeewarangamaleesha5-png"
                   target="_blank"
                   rel="noreferrer"
                   className="text-slate-300 transition hover:text-cyan-300"
@@ -58,7 +58,7 @@ export default function Footer() {
                   GitHub
                 </a>
                 <a
-                  href="https://linkedin.com"
+                  href="https://www.linkedin.com/in/maleesha-jeewaranga-b86450418/"
                   target="_blank"
                   rel="noreferrer"
                   className="text-slate-300 transition hover:text-cyan-300"

@@ -116,12 +116,12 @@ export default function ContactMe() {
             </div>
 
             <div className="mt-8 flex flex-wrap gap-3">
-              <a href="https://github.com" target="_blank" rel="noreferrer" className="inline-flex items-center gap-2 rounded-xl border border-cyan-400/15 bg-slate-950/30 px-4 py-3 text-sm text-slate-200 transition hover:border-cyan-400/40">
+              <a href="https://github.com/jeewarangamaleesha5-png" target="_blank" rel="noreferrer" className="inline-flex items-center gap-2 rounded-xl border border-cyan-400/15 bg-slate-950/30 px-4 py-3 text-sm text-slate-200 transition hover:border-cyan-400/40">
                 <GitBranch className="h-4 w-4 text-cyan-300" />
                 GitHub
               </a>
 
-              <a href="https://linkedin.com" target="_blank" rel="noreferrer" className="inline-flex items-center gap-2 rounded-xl border border-cyan-400/15 bg-slate-950/30 px-4 py-3 text-sm text-slate-200 transition hover:border-cyan-400/40">
+              <a href="https://www.linkedin.com/in/maleesha-jeewaranga-b86450418/" target="_blank" rel="noreferrer" className="inline-flex items-center gap-2 rounded-xl border border-cyan-400/15 bg-slate-950/30 px-4 py-3 text-sm text-slate-200 transition hover:border-cyan-400/40">
                 <Globe className="h-4 w-4 text-cyan-300" />
                 LinkedIn
               </a>

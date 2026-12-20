@@ -78,10 +78,10 @@ export default function Hero() {
               <a href="mailto:jeewarangamaleesha5@gmail.com" aria-label="Email" className="rounded-full border border-cyan-400/20 bg-slate-900/40 p-3 text-cyan-200 transition hover:border-cyan-300/40 hover:text-white">
                 <Mail className="h-4 w-4" />
               </a>
-              <a href="https://github.com" aria-label="GitHub" target="_blank" rel="noreferrer" className="rounded-full border border-cyan-400/20 bg-slate-900/40 p-3 text-cyan-200 transition hover:border-cyan-300/40 hover:text-white">
+              <a href="https://github.com/jeewarangamaleesha5-png" aria-label="GitHub" target="_blank" rel="noreferrer" className="rounded-full border border-cyan-400/20 bg-slate-900/40 p-3 text-cyan-200 transition hover:border-cyan-300/40 hover:text-white">
                 <GitBranch className="h-4 w-4" />
               </a>
-              <a href="https://linkedin.com" aria-label="Portfolio" target="_blank" rel="noreferrer" className="rounded-full border border-cyan-400/20 bg-slate-900/40 p-3 text-cyan-200 transition hover:border-cyan-300/40 hover:text-white">
+              <a href="https://www.linkedin.com/in/maleesha-jeewaranga-b86450418/" aria-label="LinkedIn" target="_blank" rel="noreferrer" className="rounded-full border border-cyan-400/20 bg-slate-900/40 p-3 text-cyan-200 transition hover:border-cyan-300/40 hover:text-white">
                 <Globe className="h-4 w-4" />
               </a>
             </div>
